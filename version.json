@@ -1,8 +1,8 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.0.5",
-    "apkUrl":  "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.5.apk",
-    "sha256":  "501acd929c6eb4d8f8ac79db8fac66591aeaa6b2051dc6cd5aea4984edb12f1d",
-    "notes":  "修复 B站等音源转码到 99% 卡住、重复转码；转码真正完成才显示 100%；修复更新包下载进度回跳。",
+    "versionCode":  8,
+    "versionName":  "1.0.6",
+    "apkUrl":  "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.6.apk",
+    "sha256":  "6b2193ee6adcabb5b5af6071c89354ebca15ff21bcd18b6d8976c64e4cb5a4bd",
+    "notes":  "网络加载提速；修复播放切歌、首页中心吸附、触觉节拍、听歌识曲、本地音乐与设置交互；新增会员与 15 天体验",
     "force":  false
 }
