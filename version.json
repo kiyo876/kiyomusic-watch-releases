@@ -1,8 +1,8 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.0.6",
-    "apkUrl":  "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.6.apk",
-    "sha256":  "6b2193ee6adcabb5b5af6071c89354ebca15ff21bcd18b6d8976c64e4cb5a4bd",
-    "notes":  "网络加载提速；修复播放切歌、首页中心吸附、触觉节拍、听歌识曲、本地音乐与设置交互；新增会员与 15 天体验",
-    "force":  false
+  "versionCode": 9,
+  "versionName": "1.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.7.apk",
+  "sha256": "346094d233c93e9c603aeba64a6267eb85429d61a791b6da459425b95bbd2228",
+  "notes": "新增瀑布首页与标准切换；重做表冠分页与平滑滚动；触觉音乐、Shazam识曲、八场景与五平台歌单；本地编辑去重、封面下载、播放恢复；定时暂停、壁纸编辑、12主题色、动态刷新；修复支付体验顺延、后台恢复与各类交互问题",
+  "force": false
 }
