@@ -1,8 +1,8 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.0.8",
-    "apkUrl":  "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.8.apk",
-    "sha256":  "0e10ae3e88a580992a3e41972118ef96a0ff2f8daaeba54d249143db243231ff",
-    "notes":  "1.0.8：统一歌单接入入口，支持各音源链接与 KiyoMusic 分享码；优化方屏刷音乐按钮等距排列；完善歌单分享、搜索及播放体验。",
-    "force":  false
+  "versionCode": 11,
+  "versionName": "1.0.9",
+  "apkUrl": "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.9.apk",
+  "sha256": "0edfeb84ae2cb44169994595b7e594e9ce2253b42ca3f81abf0bd7331d825c9a",
+  "notes": "微信支付说明更新；收藏锁定原音源；本地搜索一键清除；支付确认提速并固定设备码，修复已付款未生效；保留已验收触觉节拍。",
+  "force": false
 }
