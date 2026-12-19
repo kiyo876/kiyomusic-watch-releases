@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.10",
-  "apkUrl": "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.10.apk",
-  "sha256": "ea484e8981ecf449844057fcf75e9814174b7e4d36ec7bad5ebe23c4bf50498a",
-  "notes": "修复播放完成后闪退；强化续播、跨源队列与后台播放；修复喜马拉雅选集和独立进度；优化下载流式写入与音源兜底；修复支付恢复、续费天数与试用边界；提升列表、音量与系统兼容性。",
+  "versionCode": 13,
+  "versionName": "1.0.11",
+  "apkUrl": "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.11.apk",
+  "sha256": "b0268ca692cbe72309dd90f3c3ad976124535cdd451f41c2ed3c355eb4550b04",
+  "notes": "修复播放完成闪退；喜马拉雅选集改为当前作品内部集数并锁定作品内顺序播放；强化续播、队列、下载、音源与支付可靠性。",
   "force": false
 }
