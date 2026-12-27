@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
+  "versionCode": 14,
   "versionName": "1.0.10",
   "apkUrl": "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.10.apk",
-  "sha256": "d53cded54aeefbec738687ba5d560959e4811a44b0f85c23f2f81226ebe30691",
-  "notes": "新增喜马拉雅扫码登录与账号真实权益校验：未登录播放公开免费内容，登录后按会员/已购权限播放；新增“我的”、历史、登录态持久化与退出清理；保留选集、独立进度、下载与播放可靠性修复。",
+  "sha256": "cdfd6cbb0b1fb3a2b1608516e1496d524e4dcf46b07e3ea453a90e5c2d427772",
+  "notes": "",
   "force": false
 }
