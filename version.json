@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.10",
-  "apkUrl": "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.10.apk",
-  "sha256": "cdfd6cbb0b1fb3a2b1608516e1496d524e4dcf46b07e3ea453a90e5c2d427772",
+  "versionCode": 15,
+  "versionName": "1.0.11",
+  "apkUrl": "https://raw.githubusercontent.com/kiyo876/kiyomusic-watch-releases/main/apk/kiyowatch-1.0.11.apk",
+  "sha256": "722d3076042715ca686e5b3ecb3db7c9b111b4f531657fece284b0a3b1334d97",
   "notes": "",
   "force": false
 }
